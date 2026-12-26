@@ -3,7 +3,7 @@
 <title>Duckteam · Gizlilik politikası</title><link rel="stylesheet" href="style.css"><link rel="icon" href="icon.png"></head>
 <body><main>
 <header><img src="icon.png" alt=""><h1>Gizlilik politikası</h1></header>
-<p class="meta">Son güncelleme: 26 Aralık 2026 · <a href="index.html">Destek</a> · <a href="#english">English</a></p>
+<p class="meta">Son güncelleme: 27 Aralık 2026 · <a href="index.html">Destek</a> · <a href="#english">English</a></p>
 
 <div class="box"><b>Kısaca:</b> Duckteam hesap istemez, reklam ve analiz aracı içermez, seni izlemez. Geliştirici olarak hiçbir kişisel veriyi toplamıyor, saklamıyor ya da satmıyoruz. Telefonla bilgisayarın arasındaki her şey uçtan uca şifrelidir.</div>
 
@@ -13,7 +13,7 @@
 <h2>Hangi veriler, nerede?</h2>
 <ul>
 <li><b>Eşleştirme bilgileri</b> (bilgisayarın adı, adresleri ve şifreleme anahtarları) yalnızca telefonundaki iOS Anahtar Zinciri'nde saklanır ve bu cihazdan çıkmaz.</li>
-<li><b>Sohbetler ve görevler</b> senin bilgisayarında tutulur; telefon onları gösterir. Telefonda yalnızca görünüm tercihleri gibi küçük ayarlar saklanır. Uygulamayı silince telefondaki bilgiler de silinir.</li>
+<li><b>Sohbetler ve görevler</b> senin bilgisayarında tutulur; telefon onları gösterir. Telefonda yalnızca görünüm tercihleri gibi küçük ayarlar saklanır. Uygulamayı silince telefondaki bilgiler de silinir; uygulama yeniden kurulursa önceki eşleştirmeler anahtar zincirinden temizlenir.</li>
 <li><b>Kamera</b> yalnızca bilgisayarındaki QR kodu okumak için kullanılır; görüntü kaydedilmez ve gönderilmez.</li>
 <li><b>Fotoğraflar ve dosyalar</b> yalnızca senin seçtiklerin, şifreli olarak yalnızca kendi bilgisayarına gönderilir.</li>
 <li><b>Bildirimler</b> isteğe bağlıdır ve telefonda yerel olarak gösterilir; bildirim sunucusu kullanılmaz.</li>
@@ -21,8 +21,14 @@
 </ul>
 
 <h2>Bağlantı ve üçüncü taraflar</h2>
-<p>Telefon bilgisayarına aynı ağdaysa doğrudan, değilse Cloudflare üzerinden (geçici tünel ya da aracı) bağlanır. İletiler X25519, HKDF ve AES-GCM ile uçtan uca şifrelenir; Cloudflare yalnızca şifreli veriyi iletir ve içeriği göremez. Cloudflare, bağlantıyı sağlamak için IP adresi gibi teknik bilgileri kendi gizlilik politikasına göre işleyebilir.</p>
-<p>Yapay zekâ hizmetleri (ör. Claude Code, Codex CLI) bilgisayarında, kendi aboneliklerin ya da API anahtarlarınla çalışır; bu hizmetlere ne gönderildiği ve nasıl işlendiği o hizmetlerin koşullarına tabidir. API anahtarların telefona hiç gönderilmez; telefona giden metinlerde anahtarlar ve yerel klasör yolları maskelenir.</p>
+<p>Telefon bilgisayarına aynı ağdaysa doğrudan, değilse Cloudflare üzerinden (geçici tünel ya da aracı) bağlanır. İletiler X25519, HKDF ve AES-GCM ile uçtan uca şifrelenir; Cloudflare yalnızca şifreli veriyi iletir ve içeriği göremez. Duckteam'in aracısı hiçbir şey saklamaz ve kayıt (log) tutmaz. Cloudflare, bağlantıyı sağlamak için IP adresi gibi teknik bilgileri kendi gizlilik politikasına göre işleyebilir.</p>
+<h2>Yapay zekâ hizmetleri</h2>
+<p>Telefondan yazdığın mesajlar ve eklediğin fotoğraf ya da dosyalar uçtan uca şifreli olarak yalnızca kendi bilgisayarındaki Duckteam'e gider. Duckteam bunları orada <b>senin seçtiğin</b> yapay zekâ hizmetine, senin aboneliğin ya da API anahtarınla gönderir. Bu hizmetler şunlar olabilir: Anthropic (Claude Code), OpenAI (Codex CLI), Google (Gemini CLI), DeepSeek, xAI (Grok), Mistral AI, Alibaba (Qwen), Moonshot AI (Kimi), Z.ai, Perplexity ya da bilgisayarında yerel çalışan Ollama. Bu hizmetler içeriği kendi gizlilik politikalarına ve kullanım koşullarına göre işler. Duckteam'in geliştiricisi bu içerikleri görmez, saklamaz ve kimseyle paylaşmaz.</p>
+<p>Telefon uygulaması ilk gerçek mesajdan önce bu paylaşım için onayını ister. Onayını Ayarlar → Gizlilik ve destek bölümünden istediğin zaman geri alabilirsin; geri alırsan bir sonraki mesajda yeniden sorulur. Demo modunda hiçbir şey telefondan çıkmaz.</p>
+<p>API anahtarların yalnızca bilgisayarının anahtar zincirinde (macOS Anahtar Zinciri / Windows Credential Manager) durur; telefona hiç gönderilmez. Telefona giden metinlerde anahtarlar ve yerel klasör yolları maskelenir.</p>
+
+<h2>Hesap</h2>
+<p>Duckteam hesap açmanı istemez; silinecek bir hesap yoktur. Telefondaki eşleştirme bilgilerini Bilgisayarlarım ekranındaki çöp kutusuyla ya da uygulamayı silerek kaldırabilirsin; masaüstünde Telefon ekranından bir telefonun erişimini kaldırabilirsin.</p>
 
 <h2>Çocuklar</h2>
 <p>Duckteam 13 yaşından küçük çocuklara yönelik değildir ve onlardan bilerek veri toplamaz.</p>
@@ -31,6 +37,6 @@
 <p>Bu politika değişirse bu sayfa güncellenir. Sorular için: <a href="mailto:guardscloud@gmail.com">guardscloud@gmail.com</a></p>
 
 <h2 id="english">English (summary)</h2>
-<p>Duckteam requires no account and contains no ads, analytics or tracking. The developer does not collect, store or sell any personal data. The iPhone app is a remote for the Duckteam desktop app on your own computer: pairing keys stay in the iOS Keychain on your device, chats and tasks stay on your computer, the camera is only used to scan the pairing QR code, and photos or files you choose are sent only to your own computer. Traffic is end-to-end encrypted (X25519, HKDF, AES-GCM); when not on the same network it is relayed by Cloudflare, which only sees encrypted data and may process technical data such as IP addresses under its own policy. AI services run on your computer under your own subscriptions or API keys and their own terms; API keys are never sent to the phone. Not directed to children under 13. Contact: <a href="mailto:guardscloud@gmail.com">guardscloud@gmail.com</a></p>
+<p>Duckteam requires no account and contains no ads, analytics or tracking. The developer does not collect, store or sell any personal data. The iPhone app is a remote for the Duckteam desktop app on your own computer: pairing keys stay in the iOS Keychain on your device, chats and tasks stay on your computer, the camera is only used to scan the pairing QR code, and photos or files you choose are sent only to your own computer. Traffic is end-to-end encrypted (X25519, HKDF, AES-GCM); when not on the same network it is relayed by Cloudflare, which only sees encrypted data and may process technical data such as IP addresses under its own policy. Messages and attachments you send from the phone go end-to-end encrypted only to your own computer, where Duckteam forwards them to the AI service you chose (e.g. Anthropic, OpenAI, Google, DeepSeek, xAI, Mistral, Alibaba Qwen, Moonshot Kimi, Z.ai, Perplexity, or a local Ollama model) under your own subscription or API key; those services process it under their own terms. The app asks for your consent before the first message and you can withdraw it in Settings. Duckteam's relay stores nothing and keeps no logs. There is no account to create or delete. API keys are never sent to the phone. Not directed to children under 13. Contact: <a href="mailto:guardscloud@gmail.com">guardscloud@gmail.com</a></p>
 <footer>© 2026 Duckteam</footer>
 </main></body></html>
