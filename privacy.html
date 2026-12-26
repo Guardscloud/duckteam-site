@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Duckteam · Privacy policy</title><link rel="stylesheet" href="style.css"><link rel="icon" href="icon.png"></head>
+<body><main>
+<header><img src="icon.png" alt=""><h1>Privacy policy</h1></header>
+<p class="meta">Last updated: December 27, 2026 · <a href="index.html#english">Support</a> · <a href="gizlilik.html">Türkçe</a></p>
+
+<div class="box"><b>In short:</b> Duckteam requires no account, contains no ads or analytics, and does not track you. As the developer we do not collect, store or sell any personal data. Everything between your phone and your computer is end-to-end encrypted.</div>
+
+<h2>What does the app do?</h2>
+<p>The Duckteam iPhone app is a remote for the Duckteam desktop app running on your own computer. Your tasks and the AI answers are processed on your computer; the phone only talks to your computer.</p>
+
+<h2>What data, and where?</h2>
+<ul>
+<li><b>Pairing data</b> (the computer's name, addresses and encryption keys) is stored only in the iOS Keychain on your phone and never leaves the device.</li>
+<li><b>Chats and tasks</b> are kept on your computer; the phone shows them. The phone stores only small settings such as appearance and language. Deleting the app deletes this data from the phone; if the app is installed again, earlier pairings are removed from the Keychain.</li>
+<li><b>Camera</b> is used only to scan the QR code on your computer; images are neither saved nor sent.</li>
+<li><b>Photos and files</b> you pick are sent, encrypted, only to your own computer.</li>
+<li><b>Notifications</b> are optional and shown locally on the phone; no notification server is used.</li>
+<li><b>Local network</b> access is for connecting directly to your computer on the same Wi-Fi.</li>
+</ul>
+
+<h2>Connection and third parties</h2>
+<p>The phone connects to your computer directly when they are on the same network, otherwise through Cloudflare (a temporary tunnel or a relay). Messages are end-to-end encrypted with X25519, HKDF and AES-GCM; Cloudflare only forwards encrypted data and cannot see the content. Duckteam's relay stores nothing and keeps no logs. Cloudflare may process technical data such as IP addresses to provide the connection, under its own privacy policy.</p>
+
+<h2>AI services</h2>
+<p>The messages you write on the phone and the photos or files you attach go end-to-end encrypted only to Duckteam on your own computer. There, Duckteam sends them to the AI service <b>you chose</b>, with your own subscription or API key. These services can be: Anthropic (Claude Code), OpenAI (Codex CLI), Google (Gemini CLI), DeepSeek, xAI (Grok), Mistral AI, Alibaba (Qwen), Moonshot AI (Kimi), Z.ai, Perplexity, or Ollama running locally on your computer. These services process the content under their own privacy policies and terms. The developer of Duckteam neither sees, stores nor shares this content.</p>
+<p>The phone app asks for your consent to this sharing before the first real message. You can withdraw it at any time in Settings → Privacy and support; if you do, you are asked again before the next message. In demo mode nothing leaves the phone.</p>
+<p>Your API keys stay only in your computer's keychain (macOS Keychain / Windows Credential Manager) and are never sent to the phone. Keys and local folder paths are masked in any text sent to the phone.</p>
+
+<h2>Account</h2>
+<p>Duckteam does not ask you to create an account; there is no account to delete. You can remove the pairing data on the phone with the trash can on the My computers screen or by deleting the app; on the desktop you can remove a phone's access on the Phone screen.</p>
+
+<h2>Children</h2>
+<p>Duckteam is not directed to children under 13 and does not knowingly collect data from them.</p>
+
+<h2>Changes and contact</h2>
+<p>If this policy changes, this page is updated. Questions: <a href="mailto:guardscloud@gmail.com">guardscloud@gmail.com</a></p>
+<footer>© 2026 Duckteam</footer>
+</main></body></html>
