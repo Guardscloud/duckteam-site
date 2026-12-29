@@ -3,9 +3,9 @@
 <title>Duckteam · Gizlilik politikası</title><link rel="stylesheet" href="style.css"><link rel="icon" href="icon.png"></head>
 <body><main>
 <header><img src="icon.png" alt=""><h1>Gizlilik politikası</h1></header>
-<p class="meta">Son güncelleme: 27 Aralık 2026 · <a href="index.html">Destek</a> · <a href="privacy.html">English</a></p>
+<p class="meta">Son güncelleme: 29 Aralık 2026 · <a href="index.html">Destek</a> · <a href="privacy.html">English</a></p>
 
-<div class="box"><b>Kısaca:</b> Duckteam hesap istemez, reklam ve analiz aracı içermez, seni izlemez. Geliştirici olarak hiçbir kişisel veriyi toplamıyor, saklamıyor ya da satmıyoruz. Telefonla bilgisayarın arasındaki her şey uçtan uca şifrelidir.</div>
+<div class="box"><b>Kısaca:</b> Duckteam hesapsız çalışır, reklam ve analiz aracı içermez, seni izlemez. Yalnızca masaüstü uygulamasındaki isteğe bağlı GuardsX kasasını kullanmayı seçersen e-posta adresinle bir hesap açılır ve şifrelenmiş dosyaların bulutta saklanır. Kişisel veri satmayız. Telefonla bilgisayarın arasındaki her şey uçtan uca şifrelidir.</div>
 
 <h2>Uygulama ne yapar?</h2>
 <p>Duckteam iPhone uygulaması, kendi bilgisayarında çalışan Duckteam masaüstü uygulamasına bağlanan bir kumandadır. Görevlerin ve yapay zekâ yanıtları senin bilgisayarında işlenir; telefon yalnızca senin bilgisayarınla konuşur.</p>
@@ -27,8 +27,12 @@
 <p>Telefon uygulaması ilk gerçek mesajdan önce bu paylaşım için onayını ister. Onayını Ayarlar → Gizlilik ve destek bölümünden istediğin zaman geri alabilirsin; geri alırsan bir sonraki mesajda yeniden sorulur. Demo modunda hiçbir şey telefondan çıkmaz.</p>
 <p>API anahtarların yalnızca bilgisayarının anahtar zincirinde (macOS Anahtar Zinciri / Windows Credential Manager) durur; telefona hiç gönderilmez. Telefona giden metinlerde anahtarlar ve yerel klasör yolları maskelenir.</p>
 
+<h2>GuardsX kasası (isteğe bağlı, yalnızca masaüstü)</h2>
+<p>GuardsX, masaüstü uygulamasının Dosyalar sayfasındaki isteğe bağlı şifreli dosya kasasıdır. Duckteam'in başka hiçbir özelliği için gerekmez. GuardsX hesabı açarsan e-posta adresin ve parolan, giriş ve depolama hizmetini sağlayan Google Firebase'e gönderilir. Dosyalarının adları ve içerikleri yüklenmeden önce bilgisayarında AES-256-GCM ile şifrelenir; anahtarlar parolandan ve kasa şifrenden türetilir. Saklanan veriler bunlar olmadan okunamaz. Bu yüzden parolanı ya da kasa şifreni unutursan, parola sıfırlansa bile dosyalar açılamaz. Dosya sayısını, yaklaşık boyutlarını ve değişiklik zamanlarını hizmet görebilir.</p>
+<p>Kasadaki dosyaları istediğin zaman silebilirsin. Hesabını ve içindeki her şeyi sildirmek için hesabın e-posta adresinden <a href="mailto:guardscloud@gmail.com">guardscloud@gmail.com</a> adresine yaz. Google bu verileri hizmeti sağlamak için işler; IP adresi gibi teknik bilgileri kendi koşullarına göre işleyebilir.</p>
+
 <h2>Hesap</h2>
-<p>Duckteam hesap açmanı istemez; silinecek bir hesap yoktur. Telefondaki eşleştirme bilgilerini Bilgisayarlarım ekranındaki çöp kutusuyla ya da uygulamayı silerek kaldırabilirsin; masaüstünde Telefon ekranından bir telefonun erişimini kaldırabilirsin.</p>
+<p>Duckteam'in kendisi ve iPhone uygulaması hesap açmanı istemez. GuardsX hesabı yalnızca sen açtıysan vardır; nasıl sildireceğin yukarıda yazıyor. Telefondaki eşleştirme bilgilerini Bilgisayarlarım ekranındaki çöp kutusuyla ya da uygulamayı silerek kaldırabilirsin; masaüstünde Telefon ekranından bir telefonun erişimini kaldırabilirsin.</p>
 
 <h2>Çocuklar</h2>
 <p>Duckteam 13 yaşından küçük çocuklara yönelik değildir ve onlardan bilerek veri toplamaz.</p>
@@ -38,6 +42,6 @@
 
 <h2 id="english">English (summary)</h2>
 <p><a href="privacy.html">Full English version</a></p>
-<p>Duckteam requires no account and contains no ads, analytics or tracking. The developer does not collect, store or sell any personal data. The iPhone app is a remote for the Duckteam desktop app on your own computer: pairing keys stay in the iOS Keychain on your device, chats and tasks stay on your computer, the camera is only used to scan the pairing QR code, and photos or files you choose are sent only to your own computer. Traffic is end-to-end encrypted (X25519, HKDF, AES-GCM); when not on the same network it is relayed by Cloudflare, which only sees encrypted data and may process technical data such as IP addresses under its own policy. Messages and attachments you send from the phone go end-to-end encrypted only to your own computer, where Duckteam forwards them to the AI service you chose (e.g. Anthropic, OpenAI, Google, DeepSeek, xAI, Mistral, Alibaba Qwen, Moonshot Kimi, Z.ai, Perplexity, or a local Ollama model) under your own subscription or API key; those services process it under their own terms. The app asks for your consent before the first message and you can withdraw it in Settings. Duckteam's relay stores nothing and keeps no logs. There is no account to create or delete. API keys are never sent to the phone. Not directed to children under 13. Contact: <a href="mailto:guardscloud@gmail.com">guardscloud@gmail.com</a></p>
+<p>Duckteam works without an account and contains no ads, analytics or tracking. Only the optional GuardsX vault in the desktop app uses an account: your e-mail address and your files, encrypted on your computer before upload, are then stored with Google Firebase; write to the address below to have the account deleted. We never sell personal data. The iPhone app is a remote for the Duckteam desktop app on your own computer: pairing keys stay in the iOS Keychain on your device, chats and tasks stay on your computer, the camera is only used to scan the pairing QR code, and photos or files you choose are sent only to your own computer. Traffic is end-to-end encrypted (X25519, HKDF, AES-GCM); when not on the same network it is relayed by Cloudflare, which only sees encrypted data and may process technical data such as IP addresses under its own policy. Messages and attachments you send from the phone go end-to-end encrypted only to your own computer, where Duckteam forwards them to the AI service you chose (e.g. Anthropic, OpenAI, Google, DeepSeek, xAI, Mistral, Alibaba Qwen, Moonshot Kimi, Z.ai, Perplexity, or a local Ollama model) under your own subscription or API key; those services process it under their own terms. The app asks for your consent before the first message and you can withdraw it in Settings. Duckteam's relay stores nothing and keeps no logs. API keys are never sent to the phone. Not directed to children under 13. Contact: <a href="mailto:guardscloud@gmail.com">guardscloud@gmail.com</a></p>
 <footer>© 2026 Duckteam</footer>
 </main></body></html>
