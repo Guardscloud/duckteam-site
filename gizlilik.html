@@ -3,7 +3,7 @@
 <title>Duckteam · Gizlilik politikası</title><link rel="stylesheet" href="style.css"><link rel="icon" href="icon.png"></head>
 <body><main>
 <header><img src="icon.png" alt=""><h1>Gizlilik politikası</h1></header>
-<p class="meta">Son güncelleme: 29 Aralık 2026 · <a href="index.html">Destek</a> · <a href="privacy.html">English</a></p>
+<p class="meta">Son güncelleme: 31 Aralık 2026 · <a href="index.html">Destek</a> · <a href="privacy.html">English</a></p>
 
 <div class="box"><b>Kısaca:</b> Duckteam hesapsız çalışır, reklam ve analiz aracı içermez, seni izlemez. Yalnızca masaüstü uygulamasındaki isteğe bağlı GuardsX kasasını kullanmayı seçersen e-posta adresinle bir hesap açılır ve şifrelenmiş dosyaların bulutta saklanır. Kişisel veri satmayız. Telefonla bilgisayarın arasındaki her şey uçtan uca şifrelidir.</div>
 
@@ -17,11 +17,11 @@
 <li><b>Kamera</b> yalnızca bilgisayarındaki QR kodu okumak için kullanılır; görüntü kaydedilmez ve gönderilmez.</li>
 <li><b>Fotoğraflar ve dosyalar</b> yalnızca senin seçtiklerin, şifreli olarak yalnızca kendi bilgisayarına gönderilir.</li>
 <li><b>Bildirimler</b> isteğe bağlıdır ve telefonda yerel olarak gösterilir; bildirim sunucusu kullanılmaz.</li>
-<li><b>Yerel ağ</b> izni, aynı Wi-Fi'deki bilgisayarına doğrudan bağlanmak içindir.</li>
+<li><b>Yerel ağ</b> izni, aracı kullanılamadığında aynı Wi-Fi'deki bilgisayarına doğrudan bağlanabilmek içindir.</li>
 </ul>
 
 <h2>Bağlantı ve üçüncü taraflar</h2>
-<p>Telefon bilgisayarına aynı ağdaysa doğrudan, değilse Cloudflare üzerinden (geçici tünel ya da aracı) bağlanır. İletiler X25519, HKDF ve AES-GCM ile uçtan uca şifrelenir; Cloudflare yalnızca şifreli veriyi iletir ve içeriği göremez. Duckteam'in aracısı hiçbir şey saklamaz ve kayıt (log) tutmaz. Cloudflare, bağlantıyı sağlamak için IP adresi gibi teknik bilgileri kendi gizlilik politikasına göre işleyebilir.</p>
+<p>Telefon ve bilgisayarın, aynı evde olsalar bile, Duckteam'in Cloudflare'de çalışan aracısı üzerinden bağlanır; ikisi de ona dışarı doğru bağlanır. Aracıya ulaşılamazsa ya da telefon eski bir sürümle eşlendiyse aynı ağda doğrudan, dışarıda Cloudflare'in geçici tüneliyle bağlanır. Bu tünel için bilgisayarda Cloudflare'in cloudflared programı yoksa Duckteam onu resmî kaynağından kendi klasörüne indirebilir. İletiler X25519, HKDF ve AES-GCM ile uçtan uca şifrelenir; Cloudflare yalnızca şifreli veriyi iletir ve içeriği göremez. Duckteam'in aracısı iletileri saklamaz ve kayıt (log) tutmaz; yalnızca kötüye kullanımı önlemek için bir IP adresinden gelen bağlantıların sayısı yaklaşık bir dakika sayılır. Cloudflare, bağlantıyı sağlamak için IP adresi gibi teknik bilgileri kendi gizlilik politikasına göre işleyebilir.</p>
 <h2>Yapay zekâ hizmetleri</h2>
 <p>Telefondan yazdığın mesajlar ve eklediğin fotoğraf ya da dosyalar uçtan uca şifreli olarak yalnızca kendi bilgisayarındaki Duckteam'e gider. Duckteam bunları orada <b>senin seçtiğin</b> yapay zekâ hizmetine, senin aboneliğin ya da API anahtarınla gönderir. Bu hizmetler şunlar olabilir: Anthropic (Claude Code), OpenAI (Codex CLI), Google (Gemini CLI), DeepSeek, xAI (Grok), Mistral AI, Alibaba (Qwen), Moonshot AI (Kimi), Z.ai, Perplexity ya da bilgisayarında yerel çalışan Ollama. Bu hizmetler içeriği kendi gizlilik politikalarına ve kullanım koşullarına göre işler. Duckteam'in geliştiricisi bu içerikleri görmez, saklamaz ve kimseyle paylaşmaz.</p>
 <p>Telefon uygulaması ilk gerçek mesajdan önce bu paylaşım için onayını ister. Onayını Ayarlar → Gizlilik ve destek bölümünden istediğin zaman geri alabilirsin; geri alırsan bir sonraki mesajda yeniden sorulur. Demo modunda hiçbir şey telefondan çıkmaz.</p>

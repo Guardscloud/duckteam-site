@@ -3,7 +3,7 @@
 <title>Duckteam · Privacy policy</title><link rel="stylesheet" href="style.css"><link rel="icon" href="icon.png"></head>
 <body><main>
 <header><img src="icon.png" alt=""><h1>Privacy policy</h1></header>
-<p class="meta">Last updated: December 29, 2026 · <a href="index.html#english">Support</a> · <a href="gizlilik.html">Türkçe</a></p>
+<p class="meta">Last updated: December 31, 2026 · <a href="index.html#english">Support</a> · <a href="gizlilik.html">Türkçe</a></p>
 
 <div class="box"><b>In short:</b> Duckteam works without an account, contains no ads or analytics, and does not track you. Only if you choose to use the optional GuardsX vault in the desktop app is an account created with your e-mail address, and your encrypted files are stored in the cloud. We never sell personal data. Everything between your phone and your computer is end-to-end encrypted.</div>
 
@@ -17,11 +17,11 @@
 <li><b>Camera</b> is used only to scan the QR code on your computer; images are neither saved nor sent.</li>
 <li><b>Photos and files</b> you pick are sent, encrypted, only to your own computer.</li>
 <li><b>Notifications</b> are optional and shown locally on the phone; no notification server is used.</li>
-<li><b>Local network</b> access is for connecting directly to your computer on the same Wi-Fi.</li>
+<li><b>Local network</b> access is for connecting directly to your computer on the same Wi-Fi when the relay cannot be used.</li>
 </ul>
 
 <h2>Connection and third parties</h2>
-<p>The phone connects to your computer directly when they are on the same network, otherwise through Cloudflare (a temporary tunnel or a relay). Messages are end-to-end encrypted with X25519, HKDF and AES-GCM; Cloudflare only forwards encrypted data and cannot see the content. Duckteam's relay stores nothing and keeps no logs. Cloudflare may process technical data such as IP addresses to provide the connection, under its own privacy policy.</p>
+<p>Your phone and your computer connect through Duckteam's relay, which runs on Cloudflare, even when both are at home; both connect out to it. If the relay cannot be reached, or the phone was paired with an older version, they connect directly on the same network, or through a temporary Cloudflare tunnel when you are away. If Cloudflare's cloudflared program, which that tunnel needs, is not on the computer, Duckteam may download it from its official source into its own folder. Messages are end-to-end encrypted with X25519, HKDF and AES-GCM; Cloudflare only forwards encrypted data and cannot see the content. Duckteam's relay stores no messages and keeps no logs; only the number of connections from an IP address is counted for about a minute, to prevent abuse. Cloudflare may process technical data such as IP addresses to provide the connection, under its own privacy policy.</p>
 
 <h2>AI services</h2>
 <p>The messages you write on the phone and the photos or files you attach go end-to-end encrypted only to Duckteam on your own computer. There, Duckteam sends them to the AI service <b>you chose</b>, with your own subscription or API key. These services can be: Anthropic (Claude Code), OpenAI (Codex CLI), Google (Gemini CLI), DeepSeek, xAI (Grok), Mistral AI, Alibaba (Qwen), Moonshot AI (Kimi), Z.ai, Perplexity, or Ollama running locally on your computer. These services process the content under their own privacy policies and terms. The developer of Duckteam neither sees, stores nor shares this content.</p>
