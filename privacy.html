@@ -8,7 +8,7 @@
 <div class="box"><b>In short:</b> Duckteam works without an account, contains no ads or analytics, and does not track you. Only if you choose to use the optional GuardsX vault in the desktop app is an account created with your e-mail address, and your encrypted files are stored in the cloud. We never sell personal data. Everything between your phone and your computer is end-to-end encrypted.</div>
 
 <h2>What does the app do?</h2>
-<p>The Duckteam iPhone app is a remote for the Duckteam desktop app running on your own computer. Your tasks and the AI answers are processed on your computer; the phone only talks to your computer.</p>
+<p>Duckteam is a desktop app for Windows and macOS (also offered in the Microsoft Store) that brings the AI services you already use into one team, plus an iPhone app that works as a remote for it. Your tasks and the AI answers are processed on your own computer; the phone only talks to your computer.</p>
 
 <h2>What data, and where?</h2>
 <ul>
@@ -18,6 +18,16 @@
 <li><b>Photos and files</b> you pick are sent, encrypted, only to your own computer.</li>
 <li><b>Notifications</b> are optional and shown locally on the phone; no notification server is used.</li>
 <li><b>Local network</b> access is for connecting directly to your computer on the same Wi-Fi when the relay cannot be used.</li>
+</ul>
+
+<h2>The desktop app (Windows and macOS)</h2>
+<ul>
+<li><b>Chats, projects and settings</b> are stored only on your computer, in Duckteam's own app-data folder. Duckteam works in the project folders you choose; it does not upload them anywhere. Uninstalling the app and deleting that folder removes this data.</li>
+<li><b>API keys and sign-ins</b> are kept in macOS Keychain or Windows Credential Manager. AI command-line tools such as Claude Code keep their own sign-in, and Duckteam does not read your passwords.</li>
+<li><b>Updates:</b> the Microsoft Store version is updated by the Store. The downloaded version checks Duckteam's release page on GitHub for new versions; GitHub sees your IP address, as with any download.</li>
+<li><b>Benchmark data</b> for suggesting which AI fits which role is downloaded from public leaderboards on GitHub and Hugging Face, only when you refresh it. Nothing about you is sent.</li>
+<li><b>Name lookups:</b> to find the relay, Duckteam may look up its address through Cloudflare's and Google's public DNS services. Only the relay's name is sent.</li>
+<li>The desktop app has no ads, no analytics and no crash reporting service.</li>
 </ul>
 
 <h2>Connection and third parties</h2>

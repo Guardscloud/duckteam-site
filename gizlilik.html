@@ -8,7 +8,7 @@
 <div class="box"><b>Kısaca:</b> Duckteam hesapsız çalışır, reklam ve analiz aracı içermez, seni izlemez. Yalnızca masaüstü uygulamasındaki isteğe bağlı GuardsX kasasını kullanmayı seçersen e-posta adresinle bir hesap açılır ve şifrelenmiş dosyaların bulutta saklanır. Kişisel veri satmayız. Telefonla bilgisayarın arasındaki her şey uçtan uca şifrelidir.</div>
 
 <h2>Uygulama ne yapar?</h2>
-<p>Duckteam iPhone uygulaması, kendi bilgisayarında çalışan Duckteam masaüstü uygulamasına bağlanan bir kumandadır. Görevlerin ve yapay zekâ yanıtları senin bilgisayarında işlenir; telefon yalnızca senin bilgisayarınla konuşur.</p>
+<p>Duckteam, kullandığın yapay zekâ hizmetlerini tek ekipte toplayan bir Windows ve macOS masaüstü uygulamasıdır (Microsoft Store'da da sunulur); iPhone uygulaması da ona bağlanan bir kumandadır. Görevlerin ve yapay zekâ yanıtları kendi bilgisayarında işlenir; telefon yalnızca senin bilgisayarınla konuşur.</p>
 
 <h2>Hangi veriler, nerede?</h2>
 <ul>
@@ -18,6 +18,16 @@
 <li><b>Fotoğraflar ve dosyalar</b> yalnızca senin seçtiklerin, şifreli olarak yalnızca kendi bilgisayarına gönderilir.</li>
 <li><b>Bildirimler</b> isteğe bağlıdır ve telefonda yerel olarak gösterilir; bildirim sunucusu kullanılmaz.</li>
 <li><b>Yerel ağ</b> izni, aracı kullanılamadığında aynı Wi-Fi'deki bilgisayarına doğrudan bağlanabilmek içindir.</li>
+</ul>
+
+<h2>Masaüstü uygulaması (Windows ve macOS)</h2>
+<ul>
+<li><b>Sohbetler, projeler ve ayarlar</b> yalnızca bilgisayarında, Duckteam'in kendi uygulama verisi klasöründe saklanır. Duckteam senin seçtiğin proje klasörlerinde çalışır; onları hiçbir yere yüklemez. Uygulamayı kaldırıp bu klasörü silince bu bilgiler de silinir.</li>
+<li><b>API anahtarları ve girişler</b> macOS Anahtar Zinciri'nde ya da Windows Kimlik Bilgisi Yöneticisi'nde tutulur. Claude Code gibi yapay zekâ komut satırı araçları kendi girişlerini saklar; Duckteam şifrelerini okumaz.</li>
+<li><b>Güncellemeler:</b> Microsoft Store sürümünü Store günceller. İndirilen sürüm, yeni sürüm olup olmadığını GitHub'daki Duckteam yayın sayfasından denetler; her indirmede olduğu gibi GitHub IP adresini görür.</li>
+<li><b>Karşılaştırma verileri</b> (hangi yapay zekânın hangi role uyduğunu önermek için) GitHub ve Hugging Face'teki herkese açık sıralamalardan, yalnızca sen yenileyince indirilir. Seninle ilgili hiçbir şey gönderilmez.</li>
+<li><b>Ad sorguları:</b> Duckteam aracının adresini bulmak için Cloudflare'in ve Google'ın herkese açık DNS hizmetlerine sorabilir. Yalnızca aracının adı gönderilir.</li>
+<li>Masaüstü uygulamasında reklam, analiz aracı ya da hata raporu hizmeti yoktur.</li>
 </ul>
 
 <h2>Bağlantı ve üçüncü taraflar</h2>
